@@ -1,22 +1,22 @@
 {
   "username": "PedroAugSouza",
-  "generated_at": "2026-12-17T12:59:20Z",
+  "generated_at": "2026-12-18T12:41:43Z",
   "range": {
     "start": "2025-12-14",
+    "end": "2026-12-18"
+  },
+  "total_contributions": 5475,
+  "active_days": 268,
+  "avg_per_active_day": 20.4,
+  "current_streak": {
+    "length": 123,
+    "start": "2026-08-17",
     "end": "2026-12-17"
   },
-  "total_contributions": 5429,
-  "active_days": 267,
-  "avg_per_active_day": 20.3,
-  "current_streak": {
-    "length": 122,
-    "start": "2026-08-17",
-    "end": "2026-12-16"
-  },
   "longest_streak": {
-    "length": 122,
+    "length": 123,
     "start": "2026-08-17",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "best_day": {
     "date": "2026-11-25",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 772
+      "total": 818
     }
   ],
   "days": [
@@ -1547,10 +1547,14 @@
     },
     {
       "date": "2026-12-16",
-      "count": 26
+      "count": 37
     },
     {
       "date": "2026-12-17",
+      "count": 35
+    },
+    {
+      "date": "2026-12-18",
       "count": 0
     }
   ]
